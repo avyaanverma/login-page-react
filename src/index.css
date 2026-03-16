@@ -1,0 +1,107 @@
+@import "tailwindcss";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+  font-family: Helvetica, Arial, sans-serif;
+  background-color: #f4f7fa;
+}
+
+/* Page background */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f2f4f7;
+}
+
+/* App container */
+.app-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Card */
+.login-section {
+  width: 420px;
+  background: white;
+  border-radius: 16px;
+  padding: 40px;
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* Title */
+.login-section h2 {
+  font-weight: 700;
+  font-size: 2rem;
+  color: #1b273b;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.login-section p {
+  text-align: center;
+  color: gray;
+  margin-bottom: 30px;
+}
+
+/* Form */
+.login-section form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* Label */
+.login-section label {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+/* Input */
+.login-section input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #d0d7e2;
+  font-size: 14px;
+}
+
+/* Button */
+.login-section button {
+  margin-top: 10px;
+  padding: 14px;
+  background: #0f172a;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Button hover */
+.login-section button:hover {
+  background: #1e293b;
+}
+
+/* Bottom text */
+.bottom-text {
+  text-align: center;
+  margin-top: 20px;
+  color: #6b7280;
+}
+
+.bottom-text span {
+  color: #111827;
+  font-weight: 600;
+  cursor: pointer;
+}
